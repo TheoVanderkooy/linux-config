@@ -55,7 +55,7 @@ in {
     #   unrarSupport=true;
     #   nativeBuildInputs = oldAttrs.nativeBuildInputs ++ [ python3Packages.pycryptodome ];  # for DeDRM
     # }))
-    zotero
+    # zotero
 
     # Games
     steam
@@ -102,11 +102,9 @@ in {
     # org.localsend.localsend_app
     # com.github.tchx84.Flatseal
     # md.obsidian.Obsidian
-    # com.outerwildsmods.owmods_gui
     # com.discordapp.Discord
     # io.github.hakandundar34coding.system-monitoring-center
     # io.missioncenter.MissionCenter
-    # org.jitsi.jitsi-meet
     # io.freetubeapp.FreeTube
   ] ++ (if is-desktop then [
     # Custome desktop-specific apps

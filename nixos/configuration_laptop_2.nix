@@ -69,6 +69,9 @@ in {
     powertop.enable = true;
   };
 
+  services.upower.enable = true;
+  services.power-profiles-daemon.enable = true;
+
   hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [
@@ -177,10 +180,14 @@ in {
   ];
 
   services.flatpak.enable = true;
-  services.tlp.enable = true;
+  # services.tlp.enable = true;
+
+  services.displayManager = {
+    # noctalia-greeter.enable = true;
+  };
 
   programs = {
-    hyprland.enable = true;
+    # hyprland.enable = true;
     sway = {
       enable = true;
       wrapperFeatures.gtk = true;
@@ -189,6 +196,11 @@ in {
       enable = true;
       useNautilus = true;
     };
+    # noctalia = {
+    #   enable = true;
+    #   systemd.enable = true;  # TODO what does this do?
+    # };
+    # umbriel.enable = true;
     xwayland.enable = true;
     # waybar.enable = true;
     fish.enable = true;
