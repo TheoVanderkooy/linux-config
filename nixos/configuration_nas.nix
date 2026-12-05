@@ -205,7 +205,7 @@ in {
     settings = {
       server = {
         PROTOCOL = "http";  # TODO convert to https (or put behind nginx?)
-        DOMAIN = hostname;
+        ROOT_URL = hostname;
         HTTP_PORT = port-gitea;  # default value
       };
     };
@@ -230,10 +230,6 @@ in {
     # hostName = hostname;
     hostName = "${hostname}/nextcloud";
     extraApps = { };
-    config = {
-      adminuser = "admin";
-      adminpassFile = "/etc/nextcloud-admin-pass";
-    };
   };
 
   services.matrix-conduit = {

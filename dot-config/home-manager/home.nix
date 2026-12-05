@@ -111,7 +111,7 @@ in {
     adaptive-brightness
 
     # AI stuff
-    lmstudio
+    # lmstudio
     nvtopPackages.full
 
     # Large packages
@@ -457,8 +457,8 @@ in {
   programs.rofi = {
     enable = true;
     theme = "Arc-Dark";
-    terminal = "${pkgs.kitty}/bin/kitty";
-    extraConfig = {
+    settings = {
+      terminal = "${pkgs.kitty}/bin/kitty";
       modi = "run,window";
     };
     plugins = [];
@@ -586,7 +586,7 @@ in {
     enable = true;
     git = {
       enable = true;
-      diffToolMode = true;
+      mode = "both";
     };
   };
 

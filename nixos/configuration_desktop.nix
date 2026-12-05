@@ -212,6 +212,8 @@ in {
 
   hardware.i2c.enable = true;
 
+  hardware.graphics.enable = true;
+
   # User account
   users.users.${user} = {
     isNormalUser = true;
